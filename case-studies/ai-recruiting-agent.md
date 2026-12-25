@@ -17,6 +17,7 @@ My role: I design the workflow and rules, build with Claude, review changes befo
 - The first live test passed 7 of 8 checks. The agent had accepted a language score that was too low.
 - I rewrote the rule. It now rejects a score just below the limit and accepts one exactly on it.
 - I added an open/closed setting, so it doesn't offer closed roles.
+- I designed a human check: if a candidate's language score changes, the agent asks for a short video and a person decides.
 
 ## What I learned
 - The right decision with the wrong reason is still a bug.
